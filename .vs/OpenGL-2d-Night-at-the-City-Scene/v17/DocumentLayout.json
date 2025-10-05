@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\College\\SEM 7\\19CSE433-Computer Graphics and Visualization\\Lab\\OpenGL-2d-Night-at-the-City-Scene\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{050109AF-A102-40F8-AC99-2A2DC7C9C445}|OpenGL-2d-Night-at-the-City-Scene\\OpenGL-2d-Night-at-the-City-Scene.vcxproj|F:\\College\\SEM 7\\19CSE433-Computer Graphics and Visualization\\Lab\\OpenGL-2d-Night-at-the-City-Scene\\OpenGL-2d-Night-at-the-City-Scene\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{050109AF-A102-40F8-AC99-2A2DC7C9C445}|OpenGL-2d-Night-at-the-City-Scene\\OpenGL-2d-Night-at-the-City-Scene.vcxproj|solutionrelative:OpenGL-2d-Night-at-the-City-Scene\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "F:\\College\\SEM 7\\19CSE433-Computer Graphics and Visualization\\Lab\\OpenGL-2d-Night-at-the-City-Scene\\OpenGL-2d-Night-at-the-City-Scene\\main.cpp",
+              "RelativeDocumentMoniker": "OpenGL-2d-Night-at-the-City-Scene\\main.cpp",
+              "ToolTip": "F:\\College\\SEM 7\\19CSE433-Computer Graphics and Visualization\\Lab\\OpenGL-2d-Night-at-the-City-Scene\\OpenGL-2d-Night-at-the-City-Scene\\main.cpp",
+              "RelativeToolTip": "OpenGL-2d-Night-at-the-City-Scene\\main.cpp",
+              "ViewState": "AgIAAGwCAAAAAAAAAAAAAH8CAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-27T15:44:08.28Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
